@@ -2,9 +2,9 @@
 window.JET_KLIMA = {
   brand: "JET KLİMA",
   city: "İzmir",
-  phoneDisplay: "0232 000 00 00",
-  phoneTel: "+902320000000",
-  whatsapp: "905320000000",
+  phoneDisplay: "0506 124 02 07",
+  phoneTel: "+905061240207",
+  whatsapp: "905061240207",
   whatsappMessage: "Merhaba, İzmir klima hizmeti hakkında bilgi almak istiyorum.",
   email: "info@jetklima.com",
   address: "İzmir, Türkiye",
