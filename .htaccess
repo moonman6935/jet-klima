@@ -1,0 +1,9 @@
+RewriteEngine On
+
+# HTTP -> HTTPS
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# www -> apex (https://jetklima.com)
+RewriteCond %{HTTP_HOST} ^www\.jetklima\.com$ [NC]
+RewriteRule ^(.*)$ https://jetklima.com/$1 [L,R=301]
